@@ -23,7 +23,6 @@ I work mostly on the warehouse side of the ERP: receiving, put-away, bin locatio
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/git-dark.svg"><img src="./assets/git-light.svg" alt="Git"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/docker-dark.svg"><img src="./assets/docker-light.svg" alt="Docker"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pytest-dark.svg"><img src="./assets/pytest-light.svg" alt="pytest"></picture>
 </p>
 
 ### Portfolio and contact
