@@ -26,6 +26,7 @@ I work mostly on the warehouse side of the ERP: receiving, put-away, bin locatio
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pytest-dark.svg"><img src="./assets/pytest-light.svg" alt="pytest"></picture>
 </p>
 
-### Contact
+### Portfolio and contact
 
+<a href="https://panhavoan-kymeas.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" alt="Portfolio: panhavoan-kymeas.github.io"></picture></a>
 <a href="mailto:kymeaspanhavoan@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg"><img src="./assets/contact-light.svg" alt="Email kymeaspanhavoan@gmail.com"></picture></a>
